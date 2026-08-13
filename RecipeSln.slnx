@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Recipe.App/Recipe.App.csproj" />
+    <Project Path="src/Recipe.Client/Recipe.Client.csproj" />
+    <Project Path="src/Recipe.Data/Recipe.Data.csproj" />
+    <Project Path="src/Recipe.Logic/Recipe.Logic.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Recipe.Client.Tests/Recipe.Client.Tests.csproj" />
+    <Project Path="tests/Recipe.Data.Tests/Recipe.Data.Tests.csproj" />
+    <Project Path="tests/Recipe.Logic.Tests/Recipe.Logic.Tests.csproj" />
+  </Folder>
+</Solution>
